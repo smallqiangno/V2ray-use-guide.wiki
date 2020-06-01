@@ -18,7 +18,7 @@ MAC 没有显示“任何来源”选项 怎么办  [点击这里查看解决办
 
 <img src="http://www.wuliwuli6.com/dingyuePC1.png" width="1354" height="471" alt="图片加载失败时，显示这段字"/>  
 ---
-<img src="http://www.wuliwuli6.com/dingyuePC2.png" width="1380" height="466" alt="图片加载失败时，显示这段字"/> 
+<img src="http://www.wuliwuli6.com/dingyuePC2.png" width="1380" height="456" alt="图片加载失败时，显示这段字"/> 
 
 
 ### 第三步：点击右上角的该软件图标，选择订阅设置按钮：
