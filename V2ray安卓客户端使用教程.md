@@ -1,4 +1,4 @@
-## **所需的账号信息联系我获取，QQ：2995350293**
+## **想科学上网欢迎访问[科宙](http://wuliwuli6.com/)网站获取免费账号。**
 
 ## 第一步：安装软件  
 
@@ -11,27 +11,17 @@
 
 ## 第二步：操作设置：
 ### 第一步：
-<img src="https://github.com/smallqiangno/use-guide/blob/master/andriod/andriod1.jpg" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
+<img src="http://www.wuliwuli6.com/andriod1.jpg" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
 
 ### 第二步：
-<img src="https://github.com/smallqiangno/use-guide/blob/master/andriod/andriod2.jpg" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
+<img src="http://www.wuliwuli6.com/andriod2.jpg" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
 
 ### 第三步：
-<img src="https://github.com/smallqiangno/use-guide/blob/master/andriod/andriod3.jpg" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
+<img src="http://www.wuliwuli6.com/andriod3.jpg" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
 
 
 ### 第四步：
-<img src="https://github.com/smallqiangno/use-guide/blob/master/andriod/andriod4.jpg" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
-
-
-### 第五步：
-<img src="https://github.com/smallqiangno/use-guide/blob/master/andriod/andriod5.jpg" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
-
-### 第六步：
-<img src="https://github.com/smallqiangno/use-guide/blob/master/andriod/andriod6.jpg" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
-
-### 个别情况：
-<img src="https://github.com/smallqiangno/use-guide/blob/master/andriod/andriod7.jpg" width="300" height="364" alt="图片加载失败时，显示这段字"/>  
+<img src="http://www.wuliwuli6.com/andriod4.jpg" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
 
 ### 常见问题（重要）
 
