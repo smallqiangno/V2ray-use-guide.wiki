@@ -11,17 +11,17 @@
 
 ## 第二步：操作设置：
 ### 第一步：
-<img src="http://www.wuliwuli6.com/andriod1.jpg" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
+<img src="http://www.wuliwuli6.com/andriod1.png" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
 
 ### 第二步：
-<img src="http://www.wuliwuli6.com/andriod2.jpg" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
+<img src="http://www.wuliwuli6.com/andriod2.png" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
 
 ### 第三步：
-<img src="http://www.wuliwuli6.com/andriod3.jpg" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
+<img src="http://www.wuliwuli6.com/andriod3.png" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
 
 
 ### 第四步：
-<img src="http://www.wuliwuli6.com/andriod4.jpg" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
+<img src="http://www.wuliwuli6.com/andriod4.png" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
 
 ### 常见问题（重要）
 
