@@ -37,7 +37,7 @@
 
 <img src="http://www.wuliwuli6.com/windows5.png" width="667" height="709" alt="图片加载失败时，显示这段字"/> 
 
-### 第七步：右键右下角的该软件图标，然后选择服务器节点
+### 第七步：右键右下角的该软件图标，然后选择服务器节点即可
 <img src="http://www.wuliwuli6.com/windows7.png" width="557" height="256" alt="图片加载失败时，显示这段字"/> 
 
 ### 常见问题（重要）
