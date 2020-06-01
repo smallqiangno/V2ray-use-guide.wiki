@@ -1,9 +1,9 @@
-## **想科学上网欢迎访问[科宙](http://wuliwuli6.com/)网站获取免费账号。**
+## **想科学上网欢迎访问[科宙](http://wuliwuli6.com/)网站获取免费体验账号。**
 
 ## 第一步：安装软件  
 
 每个用户独立专线，多台设备可同时在线高速冲浪，网速飞一般的感觉！
-点击下载软件→安装V2rayNG 
+点击下面的下载按钮→安装V2rayNG 
 [点击下载](http://www.wuliwuli6.com/v2rayNG_1.2.8.apk)  
 
 (注意：下载的时候，如果移动网络下载不动，切换至WiFi进行下载)
@@ -11,7 +11,7 @@
 
 ## 第二步：操作设置：
 
-### 第一步：注册[科宙](http://wuliwuli6.com/)网站后，登陆网站在个人中心->我的服务中复制订阅地址
+### 第一步：注册[科宙](http://wuliwuli6.com/)网站并到邮箱中激活后登陆网站，在个人中心->我的服务中复制订阅地址
 <img src="http://www.wuliwuli6.com/dingyue1.png" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
 
 <img src="http://www.wuliwuli6.com/dingyue2.png" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
