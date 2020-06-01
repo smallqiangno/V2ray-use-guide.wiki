@@ -19,7 +19,7 @@
 ### 第二步：解压压缩包到一个目录下 （不要在C盘，解压到其它盘例如：D盘），然后点击图中的v2rayN.exe：
 <img src="http://www.wuliwuli6.com/windows0.png" width="815" height="448" alt="图片加载失败时，显示这段字"/>  
 
-### 第三步：点击右下角的如图所示的图标，弹出配置界面：
+### 第三步：点击右下角的如图所示的图标，弹出配置界面，然后点击订阅->订阅设置：
 <img src="http://www.wuliwuli6.com/windows6.png" width="344" height="163" alt="图片加载失败时，显示这段字"/>  
 
 <img src="http://www.wuliwuli6.com/windows1.png" width="959" height="624" alt="图片加载失败时，显示这段字"/>    
