@@ -13,32 +13,32 @@
 
 ### 第一步：注册[科宙](http://wuliwuli6.com/)网站并到邮箱中激活后登陆网站，在个人中心->我的服务中复制订阅地址
 <img src="http://www.wuliwuli6.com/dingyuePC1.png" width="1145" height="458" alt="图片加载失败时，显示这段字"/>  
-
-<img src="http://www.wuliwuli6.com/dingyuePC2.png" width="1018" height="500" alt="图片加载失败时，显示这段字"/> 
+---
+<img src="http://www.wuliwuli6.com/dingyuePC2.png" width="1175" height="500" alt="图片加载失败时，显示这段字"/> 
 
 ### 第二步：解压压缩包到一个目录下 （不要在C盘，解压到其它盘例如：D盘），然后点击图中的v2rayN.exe：
-<img src="http://www.wuliwuli6.com/windows0.png" width="759" height="309" alt="图片加载失败时，显示这段字"/>  
+<img src="http://www.wuliwuli6.com/windows0.png" width="815" height="448" alt="图片加载失败时，显示这段字"/>  
 
 ### 第三步：点击右下角的如图所示的图标，弹出配置界面：
-<img src="http://www.wuliwuli6.com/windows6.png" width="752" height="449" alt="图片加载失败时，显示这段字"/>  
+<img src="http://www.wuliwuli6.com/windows6.png" width="344" height="163" alt="图片加载失败时，显示这段字"/>  
 
-<img src="http://www.wuliwuli6.com/windows1.png" width="723" height="421" alt="图片加载失败时，显示这段字"/>    
+<img src="http://www.wuliwuli6.com/windows1.png" width="959" height="624" alt="图片加载失败时，显示这段字"/>    
 
 ### 第四步：在图中的地址栏中填入第一步中复制的订阅地址，然后点击确定：
-<img src="http://www.wuliwuli6.com/windows2.png" width="752" height="449" alt="图片加载失败时，显示这段字"/> 
+<img src="http://www.wuliwuli6.com/windows2.png" width="584" height="662" alt="图片加载失败时，显示这段字"/> 
 
 ### 第五步：点击订阅->更新订阅，拉取节点信息
-<img src="http://www.wuliwuli6.com/windows8.png" width="752" height="449" alt="图片加载失败时，显示这段字"/> 
+<img src="http://www.wuliwuli6.com/windows8.png" width="954" height="621" alt="图片加载失败时，显示这段字"/> 
 
 ### 第六步：点击参数设置->在基础设置、路由设置中分别按照图中的选项进行设置
-<img src="http://www.wuliwuli6.com/windows3.png" width="752" height="449" alt="图片加载失败时，显示这段字"/>
+<img src="http://www.wuliwuli6.com/windows3.png" width="952" height="610" alt="图片加载失败时，显示这段字"/>
  
-<img src="http://www.wuliwuli6.com/windows4.png" width="752" height="449" alt="图片加载失败时，显示这段字"/> 
+<img src="http://www.wuliwuli6.com/windows4.png" width="661" height="708" alt="图片加载失败时，显示这段字"/> 
 
-<img src="http://www.wuliwuli6.com/windows5.png" width="752" height="449" alt="图片加载失败时，显示这段字"/> 
+<img src="http://www.wuliwuli6.com/windows5.png" width="667" height="709" alt="图片加载失败时，显示这段字"/> 
 
 ### 第七步：右键右下角的该软件图标，然后选择服务器节点
-<img src="http://www.wuliwuli6.com/windows7.png" width="752" height="449" alt="图片加载失败时，显示这段字"/> 
+<img src="http://www.wuliwuli6.com/windows7.png" width="557" height="256" alt="图片加载失败时，显示这段字"/> 
 
 ### 常见问题（重要）
 
