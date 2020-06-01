@@ -16,9 +16,9 @@ MAC 没有显示“任何来源”选项 怎么办  [点击这里查看解决办
 
 ### 第二步：注册[科宙](http://wuliwuli6.com/)网站并到邮箱中激活后登陆网站，在个人中心->我的服务中复制订阅地址
 
-<img src="http://www.wuliwuli6.com/dingyuePC1.png" width="1354" height="481" alt="图片加载失败时，显示这段字"/>  
+<img src="http://www.wuliwuli6.com/dingyuePC1.png" width="1354" height="471" alt="图片加载失败时，显示这段字"/>  
 ---
-<img src="http://www.wuliwuli6.com/dingyuePC2.png" width="1380" height="486" alt="图片加载失败时，显示这段字"/> 
+<img src="http://www.wuliwuli6.com/dingyuePC2.png" width="1380" height="466" alt="图片加载失败时，显示这段字"/> 
 
 
 ### 第三步：点击右上角的该软件图标，选择订阅设置按钮：
