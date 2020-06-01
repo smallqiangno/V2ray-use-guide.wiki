@@ -12,7 +12,7 @@
 ## 第二步：操作设置：
 
 ### 第一步：注册[科宙](http://wuliwuli6.com/)网站并到邮箱中激活后登陆网站，在个人中心->我的服务中复制订阅地址
-<img src="http://www.wuliwuli6.com/dingyue1.png" width="200" height="390" style=“margin-right:20” alt="图片加载失败时，显示这段字"/>
+<img src="http://www.wuliwuli6.com/dingyue1.png" width="200" height="390" style=“margin-right:200” alt="图片加载失败时，显示这段字"/>
 
 <img src="http://www.wuliwuli6.com/dingyue2.png" width="200" height="390" alt="图片加载失败时，显示这段字"/>  
 
