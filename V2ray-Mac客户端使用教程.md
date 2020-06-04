@@ -4,7 +4,12 @@
 
 每个用户独立专线，多台设备可同时在线高速冲浪，网速飞一般的感觉！
 点击下面的下载按钮→安装
-[点击下载](http://www.wuliwuli6.com/V2rayU.dmg)   
+
+[普通下载](http://www.wuliwuli6.com/V2rayU.dmg)   
+
+[百度网盘下载](https://pan.baidu.com/s/1ne7TNr-M1EWHiY_p0VbEgg)
+
+**提取码: hfpg**
 
 ## 第二步：操作设置：
 
