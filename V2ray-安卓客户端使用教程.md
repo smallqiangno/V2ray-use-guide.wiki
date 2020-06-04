@@ -7,7 +7,7 @@
 
 [普通下载](http://www.wuliwuli6.com/v2rayNG_1.2.8.apk)
 
-[百度网盘下载](https://pan.baidu.com/s/1h1StH8jMQFnuGNItqGkMEw） 提取码: 3kw5
+[百度网盘下载](https://pan.baidu.com/s/1h1StH8jMQFnuGNItqGkMEw)
 
 (注意：下载的时候，如果移动网络下载不动，切换至WiFi进行下载)
 
