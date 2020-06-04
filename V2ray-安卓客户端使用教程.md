@@ -4,9 +4,10 @@
 
 每个用户独立专线，多台设备可同时在线高速冲浪，网速飞一般的感觉！
 点击下面的下载按钮→安装V2rayNG 
-[点击下载](http://www.wuliwuli6.com/v2rayNG_1.2.8.apk)  
 
-或者[百度网盘下载](https://pan.baidu.com/s/1h1StH8jMQFnuGNItqGkMEw） 提取码: 3kw5
+[普通下载](http://www.wuliwuli6.com/v2rayNG_1.2.8.apk)  
+
+[百度网盘下载](https://pan.baidu.com/s/1h1StH8jMQFnuGNItqGkMEw） 提取码: 3kw5
 
 (注意：下载的时候，如果移动网络下载不动，切换至WiFi进行下载)
 
