@@ -5,7 +5,7 @@
 每个用户独立专线，多台设备可同时在线高速冲浪，网速飞一般的感觉！
 点击下面的下载按钮→安装V2rayN 
 
-[点击下载](http://www.wuliwuli6.com/v2rayN-windows-64.zip)  
+[普通下载](http://www.wuliwuli6.com/v2rayN-windows-64.zip)  
 
 [百度网盘下载](https://pan.baidu.com/s/1VF25tZs4ehi2W09SPMogFg)
 
