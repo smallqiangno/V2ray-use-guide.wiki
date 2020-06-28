@@ -28,19 +28,19 @@ MAC 没有显示“任何来源”选项 怎么办  [点击这里查看解决办
 
 ### 第三步：点击右上角的该软件图标，选择订阅设置按钮：
 
-<img src="http://www.wuliwuli6.com/ios1.png" width="674" height="1020" alt="图片加载失败时，显示这段字"/> 
+<img src="http://www.wuliwuli6.com/mac1.png" width="674" height="1020" alt="图片加载失败时，显示这段字"/> 
 
 ### 第四步：在图中的地址栏中填上刚才复制的订阅地址，然后点击更新
 
-<img src="http://www.wuliwuli6.com/ios2.png" width="1060" height="916" alt="图片加载失败时，显示这段字"/>
+<img src="http://www.wuliwuli6.com/mac2.png" width="1060" height="916" alt="图片加载失败时，显示这段字"/>
 
 ### 第五步：选择服务器，选择PAC模式，然后点击打开按钮
 
-<img src="http://www.wuliwuli6.com/ios3.png" width="974" height="1038" alt="图片加载失败时，显示这段字"/>
+<img src="http://www.wuliwuli6.com/mac3.png" width="974" height="1038" alt="图片加载失败时，显示这段字"/>
 
-<img src="http://www.wuliwuli6.com/ios4.png" width="814" height="1026" alt="图片加载失败时，显示这段字"/>
+<img src="http://www.wuliwuli6.com/mac4.png" width="814" height="1026" alt="图片加载失败时，显示这段字"/>
 
-<img src="http://www.wuliwuli6.com/ios5.png" width="814" height="1026" alt="图片加载失败时，显示这段字"/>
+<img src="http://www.wuliwuli6.com/mac5.png" width="814" height="1026" alt="图片加载失败时，显示这段字"/>
 
 
 ### 常见问题（重要）
